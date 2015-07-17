@@ -20,22 +20,28 @@
 
   - Start building out a Flatiron Library API. In the end, it will have Students and Books. Students and Books are a `has_many` to `has_many` relationship.
   - Start with the Student resource. Students have name, age, and gender attributes.
-  - Build out the `index` action and the `show` action.
+  - Build out the `index` action and the `show` action. Return a JSON object with a message if the id is invalid.
 
 #### Testing using `cURL`
   - Test using `cURL`; explain to students what `cURL` is (just GET and POST requests from your command line).
 
 #### Filtering & Sorting
+  - Filters and sorts for the `index` action use query strings.
   - Build a filter by gender.
   - Build a sort by age.
 
 ## Simple PUT, POST, DELETE Requests
 
 #### Create, Update, and Destroy
+  - Build out the `create`, `update`, and `destroy` actions.
+  - Return status code 201 for `create` and 202 for `update` and `destroy`.
+  - For `update` and `destroy`, return a JSON object with a message if the id is invalid.
 
 #### Using Strong Params
+  - Mention that you need to use strong params for mass assignment in `create` and `update`, as always.
 
 #### Testing Note
+  - In order to test, you need to change `protect_from_forgery with: :exception` to `protect_from_forgery with: :null_session`
 
 ## Nested API Structure
 
